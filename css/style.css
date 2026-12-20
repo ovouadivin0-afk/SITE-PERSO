@@ -1,0 +1,152 @@
+/* style.css - feuille de style mon SITE-Perso */
+body{
+    background-color: rgb(255, 254, 254);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Style pour les titres */
+h1 {
+    color: rgb(41, 111, 13);
+    font-size: 2.2em;
+}
+
+h2 {
+    color: rgb(243, 150, 45);
+    border-bottom: 3px solid rgb(243, 150, 45);
+    padding-bottom: 4px;
+    margin-top: 30px;
+}
+
+/* 3.Style pour les liens */
+a {
+    color: rgb(243, 150, 45);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid rgb(243, 150, 45);
+}
+
+
+/* 4.classes et identifiants */
+.Centre {
+    text-align: center;
+}
+
+#phot-profil {
+    display:block;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 5px solid rgb(255, 255, 255);
+}
+.menu {
+    background-color: rgb(41, 111, 13);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.menu a {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin:0 12px;
+}
+/* 5. Les tablaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+caption {
+    font-weight: bold;
+    padding: 8px;
+}
+
+th, td {
+    border: 1px solid rgb(41, 111, 13);
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(41, 111, 13);
+    color: rgb(255, 255, 255);
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgb(243, 150, 45);
+
+}/* 6. Les formulaires */
+form {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,select,textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid rgb(41, 111, 13);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+input[type="checkbox"] {
+    width: auto;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: rgb(243, 150, 45);
+    outline: 2px solid rgb(243, 150, 45);
+}
+input:focus, select:focus, textarea:focus {
+outline: 2px solid rgb(243, 150, 45);
+}
+
+button{
+    margin-top: 15px;
+    background-color: rgb(41, 111, 13);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(243, 150, 45);
+}
+/* 7. sur les petits ecrans (telephone) */
+@media (max-width: 600PX) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+     font-size: 1.6em;
+}
+.menu a {
+    display: block;
+    margin: 6px 0;
+   }
+}
